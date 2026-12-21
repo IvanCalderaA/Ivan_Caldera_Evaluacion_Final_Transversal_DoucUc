@@ -1,0 +1,2 @@
+# codigo;rutCliente;codigoTour;fecha;pasajeros
+R01;18901234-9;T01;2027-01-15;2
